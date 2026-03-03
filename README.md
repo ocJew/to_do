@@ -1,8 +1,8 @@
-# Lelinho - Gerenciador de Tarefas Premium 🚀
+# Gerenciador de Tarefas Premium 🚀
 
-Lelinho é um aplicativo móvel de gerenciamento de tarefas desenvolvido com React Native e Expo, focado em alta performance, design moderno e facilidade de uso.
+Um aplicativo móvel de gerenciamento de tarefas desenvolvido com React Native e Expo, focado em alta performance, design moderno e facilidade de uso.
 
-![Logo do Lelinho](./assets/icon.png)
+![Logo](./assets/icon.png)
 
 ## ✨ Funcionalidades
 
@@ -55,7 +55,7 @@ eas build -p android --profile preview
 
 ## 👤 Autor
 
-Desenvolvido por **Lelinho Team**. 
+Desenvolvido por **Marco Aurélio**. 
 
 ---
 *Este projeto foi revitalizado para oferecer uma experiência de usuário profissional e atraente.*
